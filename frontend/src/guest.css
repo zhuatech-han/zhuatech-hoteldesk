@@ -1,0 +1,43 @@
+.guest-page {
+  max-width: 920px;
+  margin: auto;
+  padding: 84px 24px 40px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.guest-page > nav {
+  margin: 20px 0;
+  border-bottom: 1px solid #eee;
+  padding: 0;
+  gap: 24px;
+}
+.guest-page > nav button {
+  border: none;
+  padding: 0;
+  height: 40px;
+}
+.guest-page > nav .active {
+  border-bottom: 2px solid #0070cc;
+  color: #0064c8;
+}
+.guest-page p,
+.booking p {
+  margin: 12px 0;
+}
+.access {
+  max-width: 360px;
+  margin: 36px auto;
+}
+.access label {
+  margin: 16px 0;
+}
+@media (max-width: 720px) {
+  .guest-page {
+    padding: 70px 16px 24px;
+  }
+  .guest-page button,
+  .guest-page input:not([type="checkbox"]),
+  .guest-page select {
+    min-height: 40px;
+  }
+}
